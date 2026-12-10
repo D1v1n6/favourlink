@@ -6,8 +6,8 @@ function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="absolute inset-x-0 top-0 z-50">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
+    <header className="absolute left-0 right-0 top-0 z-50 overflow-hidden">
+      <div className="mx-auto flex w-full max-w-7xl items-center justify-between px-4 py-5 sm:px-6">
         {/* Logo */}
         <Link
           to="/"

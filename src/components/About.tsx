@@ -10,7 +10,7 @@ function About() {
             <img
               src="/favourlink-about-photo.webp"
               alt="Favourlink Consultancy representative"
-              className="h-[360px] w-full object-cover object-top sm:h-[420px]"
+              className="h-[360px] w-full object-cover object-[center_25%] sm:h-[420px]"
             />
           </div>
 
